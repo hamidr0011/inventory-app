@@ -207,8 +207,3 @@ The app features a single, clean screen with the following components:
 
 This project is developed for academic purposes as part of the **Mobile Application Development (MAD)** course.
 
----
-
-> **Course:** Mobile Application Development (MAD)
-> **Task:** 1 — Inventory App
-> **Instructor:** Sadaf Tanvir
